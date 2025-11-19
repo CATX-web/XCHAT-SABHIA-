@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat – Sahiba</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="chat-box">
+
+    <div class="header">
+      <!-- Profile image removed -->
+      <div class="header-text">
+        <div class="name">Sahiba</div>
+        <div class="status" id="status">Online</div>
+      </div>
+    </div>
+
+    <div class="messages" id="messages"></div>
+
+    <div id="recorder" class="recorder">
+      <b>🎤 Recording...</b>
+    </div>
+
+    <div class="input-row">
+      <input id="msgInput" placeholder="Type a message..." onkeydown="if(event.key==='Enter') sendMessage()">
+      <button onclick="startRecording()">🎤</button>
+      <button onclick="sendMessage()">Send</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
